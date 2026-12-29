@@ -1,3 +1,5 @@
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 # CARD: Counterfactual-Augmented Reasoning and Debiasing for Stance Detection
 
 **Code and datasets are coming soon.**
