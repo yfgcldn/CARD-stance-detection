@@ -12,7 +12,7 @@ The repository is currently being organized. Planned contents include:
 
 - code for data preparation and preprocessing;
 - prompt templates;
-- LLaMA-Factory-based model training configurations;
+- model training configurations;
 - code for model evaluation and analysis;
 - reproduction instructions, including external-model API/GPU dependencies and limitations.
 
