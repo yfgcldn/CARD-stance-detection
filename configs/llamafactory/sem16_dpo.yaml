@@ -1,0 +1,47 @@
+### CARD sem16_dpo — LLaMA-Factory configuration
+### Override model_name_or_path, dataset_dir and output_dir for your environment.
+
+model_name_or_path: models/Qwen3-8B
+trust_remote_code: true
+adapter_name_or_path: saves/sem16_sft  # only used for DPO
+
+stage: dpo
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_target: all
+lora_dropout: 0.0
+pref_beta: 0.1
+pref_loss: sigmoid
+
+dataset_dir: data/training_data
+dataset: sem16_dpo_train,sem16_dpo_density,sem16_dpo_emotion
+template: qwen3_nothink
+cutoff_len: 2048
+packing: false
+val_size: 0.1
+per_device_eval_batch_size: 4
+eval_strategy: steps
+eval_steps: 2000
+
+output_dir: saves/sem16_dpo
+logging_steps: 10
+save_strategy: steps
+save_steps: 2000
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+plot_loss: true
+overwrite_output_dir: true
+report_to: tensorboard
+
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 1.0e-5
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.0
+optim: adamw_torch
+bf16: true
+flash_attn: fa2

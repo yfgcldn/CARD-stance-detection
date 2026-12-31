@@ -1,0 +1,4 @@
+Text: {text}
+Target: {target}
+Output your response in JSON format with keys "Reasoning" and "Stance":
+{"Reasoning": "<your reasoning>", "Stance": "<Favor|Against|Neutral>"}

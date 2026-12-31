@@ -1,0 +1,4 @@
+Text: {text}
+Target: {target}
+Output your response in JSON format with the key "Stance":
+{"Stance": "<Favor|Against|Neutral>"}

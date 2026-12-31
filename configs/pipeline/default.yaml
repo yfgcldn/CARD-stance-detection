@@ -1,0 +1,5 @@
+# Global defaults (non-API settings)
+complexity_threshold: 0.536476212
+dl_ratio_threshold: 0.05
+random_seed: 20261228
+bootstrap_replicates: 10000

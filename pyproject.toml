@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "card-stance-detection"
+version = "0.1.0"
+description = "CARD: Counterfactual-Augmented Reasoning and Debiasing for Stance Detection"
+requires-python = ">=3.10"
+# Core (CPU / API) dependencies. requirements.txt is the unified install that
+# also includes the GPU stack (torch/transformers/peft/accelerate).
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "rapidfuzz>=3.0",
+  "textstat>=0.7",
+  "nltk>=3.8",
+  "matplotlib>=3.7",
+  "openai>=1.0,<3",
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+gpu = [
+  "torch>=2.0",
+  "transformers>=4.51",
+  "peft>=0.10",
+  "accelerate>=0.30",
+]
+
+[project.scripts]
+card = "card.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["card*"]

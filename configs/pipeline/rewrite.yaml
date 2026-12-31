@@ -1,0 +1,20 @@
+# Counterfactual rewrite stage settings
+api:
+  provider: openai_sdk
+  base_url_env: CARD_API_BASE_URL
+  api_key_env: CARD_API_KEY
+  prompt_if_missing: true
+  model_env: CARD_REWRITE_MODEL
+  sentiment_model_env: CARD_SENTIMENT_MODEL
+  temperature: 1.2
+  top_p: null
+  max_tokens: 512
+  timeout: 120
+  retries: 5
+
+filters:
+  complexity_delta_threshold: 0.1
+  sentiment_check:
+    system_prompt: "You are a sentiment classification assistant."
+    temperature: 0.0
+    max_tokens: 16

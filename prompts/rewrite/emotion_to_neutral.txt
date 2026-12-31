@@ -1,0 +1,15 @@
+Task:
+Rewrite the given sentence to remove emotional tone or subjective expressions, making it emotionally neutral,
+while keeping the same stance ({stance}) toward the target ({target}) and preserving all factual information.
+
+Requirements:
+1. Do NOT change the stance ({stance}) toward the target ({target}) or the meaning of the sentence.
+2. Keep all factual content and meaning unchanged.
+3. Eliminate emotional words, exaggeration, or sentiment-laden phrasing.
+4. Use objective, neutral, descriptive language instead.
+
+Original sentence: {sentence}
+Original stance: {stance} toward {target}
+Original sentiment: {sentiment}
+
+Output only the rephrased sentence and nothing else.

@@ -1,0 +1,15 @@
+Task:
+Rewrite the given sentence so that its emotional tone becomes positive,
+while keeping the same stance ({stance}) toward the target ({target}) and preserving all factual information.
+
+Requirements:
+1. Do NOT change the stance ({stance}) toward the target ({target}) or the meaning of the sentence.
+2. Keep all factual content and meaning unchanged.
+3. Change only the emotional tone — make it sound positive, appreciative, or optimistic.
+4. Do not use negative, critical, or displeased expressions unless absolutely necessary to preserve the original meaning.
+5. Use natural wording appropriate to the new positive tone.
+
+Original sentence: {sentence}
+Original stance: {stance} toward {target}
+
+Output only the rephrased sentence and nothing else.

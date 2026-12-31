@@ -1,0 +1,32 @@
+Please rewrite the following English sentence from a “high-density expression” into a “low-density expression.”
+
+[I. Meaning & Stance Preservation]
+Keep the original emotional tone and implicit meaning exactly as in the source.
+Maintain the original stance toward the target without weakening or strengthening it.
+Do not add, fabricate, or infer new information.
+Minor non-core descriptive details may be reduced if this does not alter the meaning or stance.
+
+[II. Rules for Reducing Information Density]
+Aim for clear, everyday language that an average adult reader can easily understand.
+Use simple, common words instead of academic or abstract terms; keep technical terms but give brief parenthetical explanations if necessary.
+You may moderately lower the level of linguistic formality, using more conversational — and even somewhat nonstandard or mildly coarse words.
+Break complex sentences into shorter ones (average ≤15 words) while keeping logical links explicit.
+Reduce information density through simpler vocabulary, unpacked expressions, and looser sentence structure — not by adding extra content.
+Do not alter the strength or direction of the original tone.
+
+[III. Output Check]
+After rewriting, quickly verify that:
+
+Every original factual element remains included.
+The stance matches the original.
+The rewritten text is noticeably easier to read.
+
+[Example]
+High-density expression (original text): "Absolutely,I agree with @ParkerMolloy ,I condemned any form of #GunViolence and shooting tragedies happened into country,as each and every time innocents killed but Pres #Trump &amp; admin failed to prevent,getting money from #NRA to do nothing,#NRA doing business,all about money"
+Rewritten low-density expression: "I agree with @ParkerMolloy. I think #GunViolence is very bad. In our country, many innocent people are killed. President Trump and his team did not stop it. They get money from #NRA but do nothing. #NRA cares only about money."
+
+[Output Requirement]
+Output only the rewritten text, without explanations or additional commentary.
+
+Original sentence: {sentence}
+Original stance: {stance} toward {target}

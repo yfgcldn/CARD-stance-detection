@@ -1,0 +1,19 @@
+# Local data, outputs and caches (anchored to repository root)
+/data/
+/results/
+/saves/
+/logs/
+/smoke/
+/models/
+.venv/
+*.egg-info/
+/build/
+/dist/
+.env
+.env.*
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

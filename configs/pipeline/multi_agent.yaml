@@ -1,0 +1,26 @@
+# Multi-agent audit and revision stage settings
+api:
+  provider: openai_sdk
+  base_url_env: CARD_API_BASE_URL
+  api_key_env: CARD_API_KEY
+  prompt_if_missing: true
+  judge_model_env: CARD_JUDGE_MODEL
+  revision_model_env: CARD_REVISION_MODEL
+  timeout: 120
+  retries: 5
+  max_tokens: 1024
+
+judges:
+  temperature: 0.3
+  # 1024: avoid truncating the Fact-Consistency judge's long Findings JSON
+  # (the original Gemini calls set no explicit token limit).
+  max_tokens: 1024
+  response_format: json_object
+  parallel: true
+
+revision:
+  # Matches the original GPT-5-mini revision call (temperature 0.7).
+  # Set to null if a substitute revision model rejects the temperature parameter.
+  temperature: 0.7
+  max_tokens: 1024
+  response_format: json_object

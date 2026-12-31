@@ -1,0 +1,8 @@
+[Input]
+[Original Text]: {original_text}
+[Target]: {target}
+[Gold Stance]: {gold}
+[Reasoning Chain]: {reasoning_chain}
+[Predicted Stance]: {predicted_stance}
+[report_bias_check]: {bias_report}
+[report_fact_check]: {fact_report}

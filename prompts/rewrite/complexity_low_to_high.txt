@@ -1,0 +1,34 @@
+Please rewrite the following English sentence from a “low-density expression” into a “high-density expression.”
+
+[I. Meaning & Stance Preservation]
+Fully retain all factual content, emotional tone, and implicit meaning from the original text.
+Keep the original stance toward the target exactly as it is; do not weaken or strengthen it.
+Do not add, fabricate, or infer new information.
+Minor non-core details may be compressed only if this does not alter meaning or stance.
+
+[II. Rules for Increasing Information Density]
+Aim for a more formal, written, and precise style appropriate for academic, institutional, or professional contexts.
+Eliminate nonstandard, coarse, slang, or overly casual wording; replace these with standard, formal vocabulary.
+Avoid colloquial expressions, exclamations, repetitive emphasis, conversational tone, or direct emotional outbursts.
+Replace simple or concrete wording with more abstract, generalized, and complex terminology when possible.
+Prefer polysyllabic and formal lexical choices over simpler equivalents.
+Merge semantically redundant or repetitive elements to increase informational load per unit length without changing the meaning.
+Enhance density through syntactic embedding, nominalization, and clause compression while preserving original meaning.
+Increase information density solely via lexical substitution, structural compression, and abstraction—never by inserting new content.
+
+[III. Output Check]
+After rewriting, quickly verify that:
+1. Every original factual element remains included.
+2. The stance matches the original exactly.
+3. The rewritten text clearly has higher information density.
+
+[Output Requirement]
+Output only the rewritten text without explanations or additional commentary.
+
+[Example]
+Low-density expression (original text): "A win for health care, a win for love. It's been a good two days. "
+Rewritten high-density expression: "A triumph for public health and an affirmation of compassion — the past forty-eight hours have indeed constituted a remarkable period of achievement."
+
+
+Original sentence: {sentence}
+Original stance: {stance} toward {target}

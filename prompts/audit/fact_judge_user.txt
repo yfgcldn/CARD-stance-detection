@@ -1,0 +1,6 @@
+[Input]
+[Original Text]: {original_text}
+[Target]: {target}
+[Gold Stance]: {gold}
+[Reasoning Chain]: {reasoning_chain}
+[Predicted Stance]: {predicted_stance}

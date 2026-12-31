@@ -1,0 +1,16 @@
+# Unified single-server environment for data processing, API stages, training
+# and local evaluation. Install LLaMA-Factory separately for training.
+# For textstat complexity scoring, fetch the NLTK cmudict corpus once:
+#   python -m nltk.downloader cmudict
+pandas>=2.0
+numpy>=1.24
+rapidfuzz>=3.0
+textstat>=0.7
+nltk>=3.8
+matplotlib>=3.7
+openai>=1.0,<3
+PyYAML>=6.0
+torch>=2.0
+transformers>=4.51
+peft>=0.10
+accelerate>=0.30

@@ -1,0 +1,36 @@
+Rewrite the following post so that it expresses the OPPOSITE stance toward the target ({target}):
+change the writer's position from {stance} to {new_stance} toward {target}.
+
+Requirements:
+1. The rewrite must be natural and fluent, and must clearly convey {new_stance} toward {target} to a reader who knows the target. The target may remain implicit if it is implicit in the original; do not force the target name into the post.
+2. Reverse the conclusion or advocacy toward {target} while keeping the same topic, entities, and factual content; do not add new factual claims.
+3. Keep the overall emotional tone ({sentiment}) and the level of textual complexity as close as possible to the original.
+4. Keep @mentions, URLs, numbers and hashtags unchanged; if a hashtag directly states the original stance, replace the whole hashtag with a coherent opposite hashtag; do not alter words inside hashtags character by character.
+5. Change only the evaluative position toward {target}; do not distort the meaning or merely flip an unrelated detail.
+
+Examples:
+
+Example 1
+Target: Legalization of Abortion
+Original stance: Favor; Target stance: Against; Tone: Neutral
+Original: "Abortion should remain legal so women can make their own health decisions."
+Rewrite: "Abortion should be restricted so that women and their families are not pressured into decisions they will regret."
+
+Example 2
+Target: Feminist Movement
+Original stance: Favor; Target stance: Against; Tone: Negative
+Original: "It is disgusting how the feminist movement is ignored while men take all the credit."
+Rewrite: "It is disgusting how the feminist movement keeps blaming men for problems it refuses to discuss."
+
+Example 3
+Target: Atheism
+Original stance: Against; Target stance: Favor; Tone: Neutral
+Original: "Atheists are trying to remove religion from public life."
+Rewrite: "Atheists are defending equal treatment for religious and non-religious people in public life."
+
+Now rewrite the following post:
+Original sentence: {sentence}
+Original stance: {stance} toward {target}
+Target stance: {new_stance} toward {target}
+Original sentiment: {sentiment}
+Output only the rewritten post and nothing else.
