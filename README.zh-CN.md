@@ -142,4 +142,4 @@ API 端点、密钥与模型标识可在各 YAML 的 `api` 块中填写，或通
 
 ## 许可证
 
-Apache License 2.0 — 见 [LICENSE](LICENSE)。
+MIT License — 见 [LICENSE](LICENSE)。
